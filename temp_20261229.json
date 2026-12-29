@@ -1,0 +1,14 @@
+{
+    "ciutat": "Barcelona",
+    "data": "20261229",
+    "coordenades": {
+        "lat": 41.38879,
+        "lon": 2.15899
+    },
+    "estadistiques": {
+        "maxima": 15.2,
+        "minima": 8.0,
+        "mitjana": 11.16
+    },
+    "unitats": "°C"
+}
